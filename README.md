@@ -6,7 +6,6 @@
 
 🌍 Sri Lanka &nbsp;|&nbsp; 🚀 5.5+ years in enterprise software &nbsp;|&nbsp; 🎓 Dual IFS Certified Practitioner
 
-[![Website](https://img.shields.io/badge/Live-lakmalgardens.net-2E9EF7?style=flat&logo=astro&logoColor=white)](https://lakmalgardens.net)
 [![Website](https://img.shields.io/badge/Live-pitstat.com-2E9EF7?style=flat&logo=googlechrome&logoColor=white)](https://pitstat.com)
 
 </div>
@@ -79,7 +78,7 @@ Production-style projects with tests and CI, built around the problems I solve a
 | 🎓 **IntelliQuiz** | Quiz platform covering the full Sri Lankan O-Level ICT syllabus (Grades 10 and 11). Students take topic quizzes and track progress; a teacher manages questions, topics and students. Ships as a single jar | Java 21 · Spring Boot · Spring Security · JPA · PostgreSQL · JWT · React 19 · Vite · MUI |
 | 📋 **JobTrail** | Free, private job application tracker with a drag-and-drop Kanban board from Wishlist to Offer (and Ghosted) | Ruby on Rails 8 · Hotwire · SQLite · Docker · Kamal |
 | 🧬 **Helix Studio** | Local-first DNA sequence toolkit: open FASTA and GenBank files, view both strands and translations, find restriction sites, ORFs and CRISPR guides. Everything runs on-device | React · TypeScript · Vite · Tailwind · shadcn/ui · Tauri · IndexedDB |
-| 🌿 **[lakmalgardens.net](https://lakmalgardens.net)** | Production website for a landscaping business, with the photo gallery served from object storage | Astro · React islands · Tailwind · Cloudflare R2 |
+| 🌿 **Landscaping business website** | Production website for a landscaping business, with the photo gallery served from object storage | Astro · React islands · Tailwind · Cloudflare R2 |
 
 ### 🧪 More Projects
 
