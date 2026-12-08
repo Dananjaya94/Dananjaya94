@@ -6,7 +6,6 @@
 
 🌍 Sri Lanka &nbsp;|&nbsp; 🚀 5.5+ years in enterprise software &nbsp;|&nbsp; 🎓 Dual IFS Certified Practitioner
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-dananjaya94-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/dananjaya94)
 [![Website](https://img.shields.io/badge/Live-lakmalgardens.net-2E9EF7?style=flat&logo=astro&logoColor=white)](https://lakmalgardens.net)
 [![Website](https://img.shields.io/badge/Live-pitstat.com-2E9EF7?style=flat&logo=googlechrome&logoColor=white)](https://pitstat.com)
 
@@ -96,9 +95,9 @@ Production-style projects with tests and CI, built around the problems I solve a
 
 ---
 
-### 📫 Connect
+### 🤝 Working Together
 
-Open to **Senior and Lead Full-Stack roles** in the Java/Spring and React ecosystems. The fastest way to reach me is [LinkedIn](https://linkedin.com/in/dananjaya94).
+Open to **Senior and Lead Full-Stack roles** and freelance projects in the Java/Spring and React ecosystems.
 
 <div align="center">
 
